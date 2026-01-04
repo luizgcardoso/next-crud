@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js CRUD
 
-## Getting Started
+**Projeto CRUD com Next.js (Server e Client Components)**
 
-First, run the development server:
+Aplicação simples para realizar operações de **Create, Read, Update e Delete** (CRUD), desenvolvida com **Next.js 16** utilizando a arquitetura **App Router**.  
+  - O projeto demonstra o uso de **Server Components** (para renderização no servidor) e **Client Components** (para interatividade), com TypeScript.
+  - Os dados são persistidos no **Google Cloud Firestore** (Firebase), permitindo armazenamento real em nuvem, sincronização em tempo real e escalabilidade.
+
+## Tecnologias Utilizadas
+
+- **Framework**: Next.js
+- **Linguagem**: TypeScript
+- **Estilização**: Tailwind CSS
+- **Banco de Dados**: Google Cloud Firestore (Firebase)
+- **SDK Firebase**: @firebase/firestore e firebase/app
+
+## Pré-requisitos
+
+- Node.js (versão 18 ou superior recomendada)
+
+## Instalação e Execução
 
 ```bash
+# Clone o repositório (se necessário)
+git clone https://github.com/luizgcardoso/next-crud.git
+cd next-crud
+
+# Instale as dependências
+npm install
+
+# Execute o servidor de desenvolvimento
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- A aplicação roda em http://localhost:3000.
+- Edite o arquivo src/app/page.tsx para modificar a página inicial.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+  
+## Funcionalidades
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Listar itens cadastrados
+- Adicionar novo cadastro via formulário
+- Editar cadastro existente
+- Excluir cadastro
+- Dados persistidos em tempo real no Cloud Firestore (Uso de Server Actions para interagir com o Firestore)
+- Uso combinado de Server Components (renderização eficiente) e Client Components (interatividade com useState, useEffect, etc.)
 
-## Learn More
+## Capturas de Tela
 
-To learn more about Next.js, take a look at the following resources:
+### Exemplo (Tela) - Tabela sem itens cadastrados
+<img width="1267" height="375" alt="home" src="https://github.com/user-attachments/assets/b6087ab4-4092-4bad-b2d5-64d5daebc456" />
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Exemplo (Tela) - Formulário para inclusão de novo cadastro
+<img width="1291" height="496" alt="novo-cadastro" src="https://github.com/user-attachments/assets/2e1b22f9-e27d-43f7-99f8-ad809b7b29aa" />
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Exemplo (Tela) - Tabela exibindo itens cadastrados
+<img width="1278" height="503" alt="lista-cadastrados" src="https://github.com/user-attachments/assets/645245b4-c285-4fa3-8806-bfcc3eb344fb" />
 
-## Deploy on Vercel
+### Exemplo (Tela) - Formulário para alteração de cadastro selecionado
+<img width="1281" height="611" alt="alterar-cadastrado" src="https://github.com/user-attachments/assets/5e90f9d2-41a1-4e2b-a4a3-60b137a7c414" />
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 
+### Contribuições
+Contribuições são bem-vindas!
+  - Abra uma issue para reportar bugs ou sugerir melhorias.
+  - Envie um pull request com suas alterações.
+
+### Autor: luizgcardoso
+Projeto criado para fins educacionais de CRUD fullstack com NEXT.JS com persistencia em banco de dados.
